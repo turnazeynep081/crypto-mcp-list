@@ -62,3 +62,9 @@ Every server is listed in the official MCP Registry as `io.github.turnazeynep081
 ## Licence
 
 MIT
+
+## Agent skills & hub pages
+
+- Skills for these servers: https://github.com/turnazeynep081/heleket-skills (8 skills, published on https://skills-hub.ai/skills/)
+- Heleket invoice MCP page on skills-hub: https://skills-hub.ai/mcp-servers/io-github-turnazeynep081-heleket-invoice-mcp
+- Telegram bot: https://t.me/getkickdrop_bot?start=src_mcplist
